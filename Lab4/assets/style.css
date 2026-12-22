@@ -1,0 +1,210 @@
+/* Reset & Font chung */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #212529;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Thanh điều hướng màu đen (Navbar) */
+.navbar {
+    background-color: #212529;
+    padding: 12px 0;
+    margin-bottom: 30px;
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.navbar-brand {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.navbar-toggler {
+    display: none;
+}
+
+.navbar-nav {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.15s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #ffffff;
+}
+
+/* Khung nội dung chính (Container) */
+.container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+main.container {
+    flex: 1;
+}
+
+/* Tiêu đề & Bố cục flex */
+h2, h4 {
+    font-weight: 600;
+    color: #212529;
+}
+
+h2 { font-size: 28px; margin-bottom: 20px; }
+h4 { font-size: 22px; }
+
+.d-flex { display: flex; }
+.justify-content-between { justify-content: space-between; align-items: center; }
+.d-inline { display: inline-block; }
+.d-block { display: block; }
+.mb-3 { margin-bottom: 16px; }
+.mb-4 { margin-bottom: 24px; }
+.mb-5 { margin-bottom: 40px; }
+.my-5 { margin-top: 20px; margin-bottom: 40px; }
+
+/* Nút bấm (Buttons) */
+.btn {
+    display: inline-block;
+    font-weight: 400;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    border: 1px solid transparent;
+    padding: 6px 12px;
+    font-size: 15px;
+    line-height: 1.5;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: opacity 0.15s ease-in-out;
+}
+
+.btn:hover {
+    opacity: 0.88;
+}
+
+.btn-sm {
+    padding: 4px 10px;
+    font-size: 13.5px;
+    border-radius: 4px;
+}
+
+.btn-primary { color: #fff; background-color: #0d6efd; border-color: #0d6efd; }
+.btn-secondary { color: #fff; background-color: #6c757d; border-color: #6c757d; }
+.btn-info { color: #000; background-color: #0dcaf0; border-color: #0dcaf0; }
+.btn-warning { color: #000; background-color: #ffc107; border-color: #ffc107; }
+.btn-danger { color: #fff; background-color: #dc3545; border-color: #dc3545; }
+
+/* Bảng dữ liệu (Table) */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: #fff;
+}
+
+.table th, .table td {
+    padding: 12px 14px;
+    text-align: left;
+    border: 1px solid #dee2e6;
+    vertical-align: middle;
+}
+
+.table-dark th {
+    background-color: #212529;
+    color: #ffffff;
+    border-color: #373b3e;
+    font-weight: 600;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Form nhập liệu (Thêm / Sửa) */
+.form-label {
+    display: inline-block;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.form-control {
+    display: block;
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #212529;
+    background-color: #fff;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.25);
+}
+
+.form-check-inline {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 18px;
+    gap: 6px;
+    cursor: pointer;
+}
+
+/* Thông báo (Alerts) */
+.alert {
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+}
+
+.alert-warning {
+    color: #664d03;
+    background-color: #fff3cd;
+    border-color: #ffecb5;
+}
+
+.alert-danger {
+    color: #842029;
+    background-color: #f8d7da;
+    border-color: #f5c2c7;
+}
+
+/* Chân trang (Footer) */
+footer {
+    background-color: #f8f9fa;
+    text-align: center;
+    padding: 16px 0;
+    margin-top: auto;
+    border-top: 1px solid #dee2e6;
+    color: #6c757d;
+    font-size: 14px;
+}
